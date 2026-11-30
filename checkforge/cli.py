@@ -5,6 +5,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from . import __version__
 from .plugin import SEVERITIES
 from .report import Report
 from .runner import discover_checks, run_checks
@@ -18,6 +19,7 @@ def _build_parser() -> argparse.ArgumentParser:
         description="Agregador de auditorías de repositorios (dependencias, secretos, "
         "código muerto, hotspots de git...) en un único informe.",
     )
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     analyze = sub.add_parser("analyze", help="Analiza un repositorio")
