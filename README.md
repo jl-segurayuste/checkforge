@@ -1,5 +1,6 @@
 # checkforge
 
+[![PyPI](https://img.shields.io/pypi/v/checkforge.svg)](https://pypi.org/project/checkforge/)
 [![CI](https://github.com/jl-segurayuste/checkforge/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/checkforge/actions/workflows/ci.yml)
 [![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/checkforge/blob/main/pyproject.toml)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/checkforge/blob/main/LICENSE)
@@ -44,10 +45,10 @@ es un plugin independiente.
 
 ## Instalación
 
-Todavía no está publicado en PyPI, así que se instala directamente desde GitHub:
-
 ```bash
-pip install git+https://github.com/jl-segurayuste/checkforge.git
+pipx install checkforge    # recomendado para herramientas de línea de comandos
+# o bien
+pip install checkforge
 ```
 
 ## Uso
