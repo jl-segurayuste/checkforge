@@ -1,5 +1,9 @@
 # checkforge
 
+[![CI](https://github.com/jl-segurayuste/checkforge/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/checkforge/actions/workflows/ci.yml)
+[![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/checkforge/blob/main/pyproject.toml)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/checkforge/blob/main/LICENSE)
+
 Un único comando que agrega varias auditorías de un repositorio —
 dependencias, secretos, código muerto, historial de git — en un solo
 informe, en vez de tener que ejecutar y leer media docena de herramientas
@@ -25,7 +29,7 @@ Total: 3 hallazgo(s) — 1 high, 2 low
 
 ## Así se ve
 
-![Salida de checkforge sobre un proyecto de ejemplo](docs/img/demo.svg)
+![Salida de checkforge sobre un proyecto de ejemplo](https://raw.githubusercontent.com/jl-segurayuste/checkforge/main/docs/img/demo.svg)
 
 <sub>Ejecución real sobre un proyecto Python de ejemplo con un secreto, un fichero huérfano y el README desfasado (todos los datos son ficticios).</sub>
 
