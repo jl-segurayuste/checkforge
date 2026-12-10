@@ -37,7 +37,7 @@ dev = [
 Homepage = "https://github.com/jl-segurayuste/checkforge"
 Source = "https://github.com/jl-segurayuste/checkforge"
 Issues = "https://github.com/jl-segurayuste/checkforge/issues"
-Changelog = "https://github.com/jl-segurayuste/checkforge/releases"
+Changelog = "https://github.com/jl-segurayuste/checkforge/blob/main/CHANGELOG.md"
 
 [project.scripts]
 checkforge = "checkforge.cli:main"
