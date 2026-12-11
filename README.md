@@ -112,7 +112,7 @@ mi_check = "mi_paquete.checks:MiCheck"
 
 Con tu paquete instalado, `checkforge list-checks` ya lo verá. Ejemplo
 real y funcional, no solo el fragmento de arriba:
-[`examples/js-stale-deps-plugin`](examples/js-stale-deps-plugin) — puerto
+[`examples/js-stale-deps-plugin`](https://github.com/jl-segurayuste/checkforge/tree/main/examples/js-stale-deps-plugin) — puerto
 a JavaScript/TypeScript del check `stale_deps`, con sus propios tests.
 
 Otras ideas obvias para un plugin de terceros: soporte a más lenguajes en
@@ -129,7 +129,7 @@ pytest
 ruff check .
 ```
 
-Ver [CONTRIBUTING.md](CONTRIBUTING.md) antes de mandar un check nuevo o
+Ver [CONTRIBUTING.md](https://github.com/jl-segurayuste/checkforge/blob/main/CONTRIBUTING.md) antes de mandar un check nuevo o
 un cambio al núcleo.
 
 ## Licencia
