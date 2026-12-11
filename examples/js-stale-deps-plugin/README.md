@@ -41,7 +41,7 @@ igual que a cualquiera de sus checks incorporados.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"   # instala tambien checkforge desde PyPI
+pip install -e ".[dev]"   # instala también checkforge desde PyPI
 pytest
 ruff check .
 ```
