@@ -81,7 +81,7 @@ _PRIVATE_IP = re.compile(
 def _tracked_files(repo_path: Path) -> list[Path]:
     try:
         out = subprocess.run(
-            ["git", "-c", "core.quotePath=false", "ls-files"], cwd=repo_path, capture_output=True, text=True,
+            ["git", "-c", "core.fsmonitor=false", "-c", "core.quotePath=false", "ls-files"], cwd=repo_path, capture_output=True, text=True,
             check=True, timeout=30,
         )
         return [repo_path / line for line in out.stdout.splitlines() if line]

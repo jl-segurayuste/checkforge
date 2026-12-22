@@ -24,7 +24,7 @@ def _git(repo_path: Path, *args: str) -> str | None:
         out = subprocess.run(
             # quotePath=false: sin esto git escapa las rutas no ASCII ("v\303\255deo.bin") y no se
             # podían abrir: un fichero grande con tildes en el nombre se saltaba en silencio
-            ["git", "-c", "core.quotePath=false", *args], cwd=repo_path, capture_output=True, text=True,
+            ["git", "-c", "core.fsmonitor=false", "-c", "core.quotePath=false", *args], cwd=repo_path, capture_output=True, text=True,
             check=True, timeout=60,
         )
         return out.stdout
