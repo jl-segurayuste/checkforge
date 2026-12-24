@@ -7,6 +7,13 @@ release en GitHub; desde la 0.1.8, también su paquete en PyPI. Las versiones an
 
 ## [Sin publicar]
 
+## [0.1.9] — 2026-12-24
+
+### Seguridad
+- Analizar un repositorio ajeno cuyo `.git/config` definiera `core.fsmonitor` ejecutaba ese programa.
+  Ahora se anula en las llamadas a git. Un repositorio clonado no trae esa configuración; sí puede
+  traerla uno recibido como carpeta o ZIP.
+
 ### Interno
 - CI: comprobación de tipos con mypy y cobertura mínima en todos los jobs de tests.
 
@@ -90,7 +97,8 @@ release en GitHub; desde la 0.1.8, también su paquete en PyPI. Las versiones an
 - Primera versión: núcleo con arquitectura de plugins (entry points) y cuatro checks: `secrets`,
   `dead_files`, `git_hotspots` y `stale_deps`.
 
-[Sin publicar]: https://github.com/jl-segurayuste/checkforge/compare/v0.1.8...HEAD
+[Sin publicar]: https://github.com/jl-segurayuste/checkforge/compare/v0.1.9...HEAD
+[0.1.9]: https://github.com/jl-segurayuste/checkforge/releases/tag/v0.1.9
 [0.1.8]: https://github.com/jl-segurayuste/checkforge/releases/tag/v0.1.8
 [0.1.7]: https://github.com/jl-segurayuste/checkforge/releases/tag/v0.1.7
 [0.1.6]: https://github.com/jl-segurayuste/checkforge/releases/tag/v0.1.6
